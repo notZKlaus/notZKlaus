@@ -15,7 +15,7 @@ Próximo passo: React.
 
 | Projeto | O que é | Ver no ar |
 | --- | --- | --- |
-| [AluraBook](https://github.com/notZKlaus/alurabook) | Página de livraria responsiva feita com HTML e CSS, seguindo a abordagem mobile-first | [Abrir site](https://notzklaus.github.io/alurabook/) |
+| [AluraBooks](https://github.com/notZKlaus/alurabook) | Página de livraria responsiva feita com HTML e CSS, seguindo a abordagem mobile-first | [Abrir site](https://notzklaus.github.io/alurabook/) |
 | [ZKlaus Links](https://github.com/notZKlaus/ZKlaus-links) | Minha página de links, criada do zero | [Abrir site](https://notzklaus.github.io/ZKlaus-links/) |
 
 ## Tecnologias
